@@ -1,10 +1,10 @@
-version=0.96
-nouveau=Nouveau : l'îlot, en haut de ton écran. Musique, volume, micro, casque : passe la souris dessus pour l'ouvrir. Il se règle dans l'onglet Îlot.
-fichier=Yokobar.exe|622080|e08d8fbf5b72edc72be6034cf648a4e7ea7bc588a45834865f99e7719315b788|0.96/Yokobar.exe
+version=0.97
+nouveau=Nouveau : le verre épais. Le dock, les panneaux, les widgets et les icônes plient ton fond d'écran sur leurs bords, comme une loupe. Tout se règle dans l'onglet Apparence.
+fichier=Yokobar.exe|648192|058bf2465283fd216e4a4665f48d2eda87636f776808a442c4291da0c8a30f41|0.97/Yokobar.exe
 fichier=PresentMon-LICENCE.txt|7849|e9d8904fde1367b52ad652496d9ebe0107bca460dce6b7a6634e6cb926156ccb|0.8/PresentMon-LICENCE.txt
 fichier=PresentMon.exe|980320|809c339627136cb618b1c702a330045614d90bed42a9a4c74f0d817d8142845a|0.8/PresentMon.exe
 fichier=police/Sora-LICENCE.txt|4478|fdd8dfd9b77fc1b71917ba0b8c6f86152f8daa96f4b51a5f41391b4ebf5dc322|0.8/police/Sora-LICENCE.txt
 fichier=police/Sora-Light.ttf|57964|f5ba205911a8856328a36b7d1ac7ad0d94f5204fb5a72e3b39c2263d5dd9e357|0.8/police/Sora-Light.ttf
 fichier=police/Sora-Regular.ttf|57796|647631fce2f0cda4e5e87209bbd6a96b18042577d8917075e75b2eeb901ca9cd|0.8/police/Sora-Regular.ttf
 fichier=police/Sora-SemiBold.ttf|57980|a566f4a4e9ba8ee5c06b341305f63dddedc11348765d33ec8a65d905c0148e8b|0.8/police/Sora-SemiBold.ttf
-signature=1F+dlgGmMnb3xvsJsWcOUflNCEkVOXeLbzD+tq1X3h14yKtcfwuuVfNnCf8s55uYQv2rNsfg3DplJPB4iUkik0YATooX5U2lKrAKZ9xs4RuTovsj2KlnV/NFzqTfe949TNcsXpMKmXVtswRXCjA2tOSMmaMtygWZizN4TEKMQNUS13EjPN5BDc8Fib5yW+5+vkp2T9hobcPnnOvJxfYLqGYeRWu82oIbZj/GrKbtbOeabhRY2UTPfhwseYA/BNgBgx6V3s+8QAhcA9U+6wymtpaUzAL8I9YB/2kXSM1ILN+vOEdAvywu6BFo72MSYUPzOE7ELwiS11Wt7VEArK3+cJyctQWPAtF2JPITDBa4qjXt6SfbVyTYD9igk7vRPNQ7H7h33MdjqtNkI15E5UTnPP1BIh91r2UW6yciRzyvZO4wbWkqaE785LBJIShwDWNyKdGV1nVQfTKfLKyOu59yLWA2W+5yCgjtCif87eqH/tjrQ+UPLIN/rQCvW+jfJMyg
+signature=pSQa3KLaj6B3RatsahBvaJLi1f/ioYY+FXU5d93mi25ZFd/i3eNGbLWEAMKC6g7GXGmZ6RI34m+Eo3VWbiqEIx5SIS+j+XFi80e4jafKDqB2+Qnw8Ygyd9qtT5xZU9bsOp7ZW6VIspsJDLlKHoPnNyo4jszrwQkI75d6ttnMfD09iSNWAOIXPTcFhyKLLR0lEW6+W3xuEArRRmxc6gJpQ+9onnRnVUCfYMRhJSgHcse3ZEG/Zn/bzPZF0Q+R0+MBZ4iploalrWuSMfXgOmv/cnUQwtXdKE6ub3AcwPv8UgIVyoayjyoiLHSVpzYpU41ACRj6x7WcWQzW8wV9vdSyQxpx+hrpZ+fCyByBxomkzSit2yuEMMA3SAjq2Cvcgwp+ZW0an0GtbFYtvVlM+AXKqZ6v85B8Rrq4Uanc/O8W7ly5dzMskepyOc0H0O9mIKVLZD16oHRNB3xUeEYsdjHIYxUGrqb5lNHEL8Wh+TH71yfmyDAjVhDt0qWTnf5ON/k9
